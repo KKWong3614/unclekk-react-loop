@@ -20,22 +20,39 @@ git clone https://github.com/KKWong3614/unclekk-react-loop.git "$HOME/.workbuddy
 或下载 Release 中的 zip，解压到技能目录即可。
 Or download the zip from the Release and extract it into your skills directory.
 
+## 快速开始 Quick Start
+
+不用读完文档：**把任务原样发出来，补一句"用 ReAct 分步做"**。
+
+Start without reading everything: **send your task as-is and add "用 ReAct 分步做"** (do it step by step with ReAct).
+
+```
+用 ReAct 分步做：先查一下 ~/.workbuddy/skills/ 下有哪些技能，找出名字带 memory 的，再告诉我各自的版本号。
+```
+
 ## 目录结构 Directory Structure
 
 ```
 unclekk-react-loop/
-├── SKILL.md      # 技能主文件（含 frontmatter）
-├── README.md     # 本文件
-├── LICENSE       # MIT 许可证
-├── references/   # 参考文档（如有）
-├── scripts/      # 可执行脚本（如有）
-└── templates/    # 模板（如有）
+├── SKILL.md                      # 技能主文件（含 frontmatter）
+├── README.md                     # 本文件
+├── LICENSE                       # MIT 许可证
+├── CHANGELOG.md                  # 版本变更记录
+├── scripts/
+│   ├── demo_react_loop.py        # 最小可运行示例（零依赖、可执行的闭环演示）
+│   └── validator.py              # 红线合规校验器（Finish 前自检，软约束变可验证报错）
+└── references/
+    ├── e2e-example.md            # 多步复杂场景完整轨迹（6 步，含 STOP 决策与证据编号）
+    ├── anti-patterns.md          # 4 类错误用法的 ❌→✅ 轨迹级对照 + 禁忌清单
+    ├── faq-deep.md               # 深度 FAQ 10 题（领域适配/平台兼容/定制化/数据安全/商用授权）
+    ├── react_prompt.md           # ReAct 论文原版 few-shot 格式参考
+    └── evolution-log.md          # 进化与审计流水
 ```
 
 ## 版本 Version
 
-当前版本：`1.1.5`
-Current version: `1.1.5`
+当前版本：`1.3.4`
+Current version: `1.3.4`
 
 ## 许可证 License
 
